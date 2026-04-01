@@ -1,0 +1,26 @@
+UNCALIBRATED STEREO REPORT SUMMARY
+========================================
+Left source : left.jpg
+Right source: right.jpg
+Inlier correspondences used for geometry: 40
+
+Method summary:
+1. ORB features + Lowe ratio test for tentative correspondences.
+2. Fundamental matrix F estimated with RANSAC.
+3. Essential matrix E computed as K^T F K.
+4. Relative pose recovered from E.
+5. Translation scaled using the known stereo baseline.
+6. Selected object point triangulated to estimate metric distance.
+
+Estimated distance from left camera: 6.635971 m
+Ground truth distance: 1.143000 m
+Absolute error: 5.492971 m
+Relative error: 480.5749 %
+
+Report figure files:
+- annotated_setup.png
+- inlier_matches.png
+- object_selection_helper.png (if GUI selection was used)
+
+Matrix file:
+- matrices_and_results.txt
